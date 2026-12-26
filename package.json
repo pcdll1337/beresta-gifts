@@ -1,0 +1,22 @@
+{
+	"name": "beresta-gifts",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"deploy": "wrangler deploy"
+	},
+	"devDependencies": {
+		"wrangler": "^4.0.0"
+	},
+	"cloudflare": {
+		"bindings": {
+			"BOT_TOKEN": {
+				"description": "Токен бота из @BotFather"
+			},
+			"SHOP": {
+				"description": "Хранит заказы, ничего менять не нужно"
+			}
+		}
+	}
+}
